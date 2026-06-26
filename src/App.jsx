@@ -37,8 +37,8 @@ export default function App() {
         <span className="hero-badge">Now available</span>
         <h1>Con lo mismo de antes, ahora mas</h1>
         <p>
-          A minimal foundation for ideas that deserve space to breathe.
-          Simple tools, clean defaults, nothing extra.
+          Ideas e iniciativas que tus proyectos necesitan plasmar.
+          Herramientas simples y procesos eficientes.
         </p>
         <div className="hero-actions">
           <a href="#features" className="btn-primary">Qué ofrecemos</a>
